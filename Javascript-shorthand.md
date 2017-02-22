@@ -9,8 +9,8 @@ const b = 'bx'
 const obj[a] = 1  
 const obj[b] = 2`    
 is equal:  
-`const a = 'ax'  
-const b = 'bx'  
+`const a = "ax"  
+const b = "bx"  
 const obj = {  
  [a]: 1,  
  [b]: 2  
