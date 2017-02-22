@@ -3,3 +3,4 @@
 # For ... in
 # For ... of
 # Map
+# Compare
