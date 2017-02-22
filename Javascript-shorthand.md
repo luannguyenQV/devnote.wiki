@@ -6,8 +6,9 @@ is equal:
 # 2. Object
 `const a = 'ax';
 const b = 'bx';
-const obj[a] = 1;
-const obj[b] = 2`;  
+let obj = {};
+obj[a] = 1;
+obj[b] = 2`;  
 is equal:  
 `const a = "ax"; 
 const b = "bx"; const obj = { [a]: 1, [b]: 2 }`  
